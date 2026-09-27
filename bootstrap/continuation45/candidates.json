@@ -1,0 +1,37 @@
+{
+  "continuation": "45",
+  "reviewed_at": "2026-09-27",
+  "base_ref": "main",
+  "candidates": [
+    {
+      "name": "Synapse",
+      "category": "coding-agent",
+      "installer": "uv tool install synapse-cli-agent",
+      "installer_type": "uv",
+      "binary": "synapse",
+      "upstream": "https://github.com/alex8224/synapse-agent",
+      "changed": "New catalog identity. Current upstream and PyPI documentation publish a one-command uv install for a terminal-first coding-agent runtime with TUI, chat/run modes, persistent goals and sessions, token-aware context compaction, MCP, skills, sub-agents, approvals, and OpenAI-compatible provider profiles.",
+      "verified_on": "2026-09-27"
+    },
+    {
+      "name": "AgentCheck",
+      "category": "agent-infrastructure",
+      "installer": "npm install -g @agentcheck/cli",
+      "installer_type": "npm",
+      "binary": "agentcheck",
+      "upstream": "https://github.com/emreordu/agentcheck",
+      "changed": "New catalog identity. Current upstream and npm docs publish the CLI package and binary, with local Git-backed checkpoints, deterministic change/risk findings, JSON output, and no backend, account, upload, LLM/API call, or telemetry.",
+      "verified_on": "2026-09-27"
+    },
+    {
+      "name": "h2",
+      "category": "agent-orchestrator",
+      "installer": "git clone https://github.com/dcosson/h2.git && cd h2 && make build && ln -s $(pwd)/h2 ~/.local/bin/h2",
+      "installer_type": "source",
+      "binary": "h2",
+      "upstream": "https://github.com/dcosson/h2",
+      "changed": "New catalog identity. Current upstream documents a terminal-first agent runner and orchestration layer that wraps existing coding-agent TUIs, supports background sessions, messaging, pods, roles, permissions, Telegram bridging, and worktree-oriented multi-agent coordination. Source build is currently the documented install path.",
+      "verified_on": "2026-09-27"
+    }
+  ]
+}
