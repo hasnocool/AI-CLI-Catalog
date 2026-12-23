@@ -3,7 +3,7 @@
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
 > Last reviewed: 2026-12-23
-> Catalog entries: **503**
+> Catalog entries: **508**
 
 
 ## December 2026 verified additions
@@ -22,6 +22,20 @@ This targeted refresh adds **8 new upstream projects** and updates the existing 
 | Goa | `coding-agent` | `go install github.com/pijalu/goa/cmd/goa@latest` | `goa` | https://github.com/pijalu/goa |
 
 The former `agentty` project has moved to the xibe name and upstream repository. Its catalog slug remains `agentty` to avoid breaking existing catalog consumers; its displayed name, installer, binary and source URL now point to xibe.
+
+## Additional verified CLI discoveries — December 23, 2026
+
+This supplemental pass adds **5 projects** missing from the 503-entry snapshot. Entries were checked against their upstream repositories or official documentation.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| DeepSeek Harness | `agent-harness` | `npx @deepseek-ai/dsh web` | `dsh` | https://github.com/deepseek-ai/deepseek-harness |
+| Agent Autoloop | `agent-orchestrator` | `curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh \| sh` | `agent-autoloop` | https://github.com/KKKKhazix/agent-autoloop |
+| Senpi | `coding-agent` | `npm install -g --ignore-scripts @code-yeongyu/senpi` | `senpi` | https://github.com/code-yeongyu/senpi |
+| telemetry.dev CLI | `observability` | `npm install -g @telemetry-dev/cli` | `telemetry` | https://telemetry.dev/docs/platform/cli |
+| Anthropic Claude Platform CLI | `provider-cli` | `brew install anthropics/tap/ant` | `ant` | https://github.com/anthropics/anthropic-cli |
+
+**Caveats:** DeepSeek Harness is a developer preview with breaking changes expected. Senpi describes itself as an experimental fork of pi-mono. Agent Autoloop requires Node.js 24+, Git, and an already-authenticated command-line agent. telemetry.dev's CLI uses browser-based sign-in and grants read-only access to one workspace. Anthropic's `ant` CLI authenticates with a Claude Console account or an API key; it is the Claude Platform API CLI, not Claude Code.
 
 ## September 2026 deep research expansion
 
@@ -100,23 +114,23 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 
 | Category | Entries |
 |---|---:|
-| `coding-agent` | 90 |
+| `coding-agent` | 91 |
 | `agent-infrastructure` | 66 |
-| `agent-harness` | 64 |
+| `agent-harness` | 65 |
 | `mcp-tooling` | 54 |
-| `agent-orchestrator` | 42 |
+| `agent-orchestrator` | 43 |
 | `provider-agent` | 34 |
 | `inference` | 23 |
 | `agent-framework` | 22 |
 | `provider-infrastructure` | 19 |
-| `observability` | 17 |
+| `observability` | 18 |
 | `gateway` | 15 |
 | `eval-harness` | 13 |
 | `agent-ui` | 12 |
 | `security-eval` | 9 |
 | `general-ai-cli` | 8 |
 | `model-tooling` | 6 |
-| `provider-cli` | 5 |
+| `provider-cli` | 6 |
 | `acp-bridge` | 2 |
 | `agent-launcher` | 2 |
 
