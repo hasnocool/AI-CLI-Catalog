@@ -3,8 +3,21 @@
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
 > Last reviewed: 2026-12-23
-> Catalog entries: **521**
+> Catalog entries: **525**
 
+
+## December 23, 2026 follow-up discovery
+
+This follow-up adds **6 new CLI projects** verified against their upstream repositories or official documentation. It also refreshes the existing Codewhale entry, including its repository URL and ACP/MCP support. Unknown capabilities remain `null`.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| LocalCode AI | `coding-agent` | `npm install -g https://github.com/LocalCode-AI/LocalCode/releases/latest/download/localcode-agent.tgz` | `localcode` | https://github.com/LocalCode-AI/LocalCode |
+| Tact | `coding-agent` | `curl -fsSL https://raw.githubusercontent.com/rust-infra/tact/main/scripts/install.sh \| bash` | `tact-ui` | https://github.com/rust-infra/tact |
+| Pax | `coding-agent` | `uv tool install pydantic-ai-pax` | `pax` | https://github.com/pydantic/pydantic-ai/tree/main/src/pydantic_ai_pax |
+| Opsh | `general-ai-cli` | `curl -fsSL https://opsh.dev/install.sh \| sh` | `opsh` | https://github.com/opsh-dev/opsh |
+| Pixel Agents | `agent-ui` | `npx pixel-agents` | `pixel-agents` | https://github.com/pixel-agents-hq/pixel-agents |
+| Magi Agent | `coding-agent` | `git clone https://github.com/BolivarTech/magi.git && cd magi && cargo build --release` | `magi-rs` | https://github.com/BolivarTech/magi |
 
 ## December 2026 verified additions
 
@@ -114,7 +127,7 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 
 | Category | Entries |
 |---|---:|
-| `coding-agent` | 93 |
+| `coding-agent` | 96 |
 | `agent-infrastructure` | 70 |
 | `agent-harness` | 67 |
 | `mcp-tooling` | 54 |
@@ -126,7 +139,7 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 | `observability` | 18 |
 | `gateway` | 15 |
 | `eval-harness` | 13 |
-| `agent-ui` | 12 |
+| `agent-ui` | 13 |
 | `security-eval` | 9 |
 | `general-ai-cli` | 9 |
 | `model-tooling` | 6 |
