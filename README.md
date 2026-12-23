@@ -610,4 +610,4 @@ This review adds **4 de-duplicated projects** to the machine-readable catalog. I
 | MiniMax Code | `coding-agent` | `curl -fsSL https://filecdn.minimax.chat/public/install.sh \| bash` | `mcode` | https://github.com/MiniMax-AI/minimax-code |
 | NBX Code | `coding-agent` | `pip install nbx-code` | `nibux` | https://pypi.org/project/nbx-code/ |
 
-The machine-readable `catalog.json` remains the canonical source of truth. The category totals above are historical snapshots and should be regenerated from `catalog.json` when the catalog summary is next refreshed.
+The category totals in this README were regenerated from `catalog.json` for the December 23, 2026 snapshot. The machine-readable `catalog.json` remains the canonical source of truth.
