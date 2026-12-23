@@ -581,3 +581,16 @@ This pass adds **4 newly verified terminal-first AI tools** discovered from curr
 | Cairn | `observability` | `uv tool install cairn-workspace` | `cairn` | https://github.com/Harsh-Daga/Cairn |
 
 The machine-readable `catalog.json` remains the canonical source of truth.
+
+## Newly verified CLI entries — December 23, 2026
+
+This review adds **4 de-duplicated projects** to the machine-readable catalog. Install commands and capabilities were checked against upstream project documentation or the published package listing; unknown capability flags remain `null` where not established.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| Freehand | `agent-harness` | `curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh \| sh` | `freehand` | https://github.com/microsoft/FreeHand |
+| Octet | `coding-agent` | `curl --proto '=https' --tlsv1.2 -LsSf https://github.com/skaft-software/octet/releases/download/v0.10.4/install-octet.sh \| sh` | `octet` | https://github.com/skaft-software/octet |
+| MiniMax Code | `coding-agent` | `curl -fsSL https://filecdn.minimax.chat/public/install.sh \| bash` | `mcode` | https://github.com/MiniMax-AI/minimax-code |
+| NBX Code | `coding-agent` | `pip install nbx-code` | `nibux` | https://pypi.org/project/nbx-code/ |
+
+The machine-readable `catalog.json` remains the canonical source of truth. The category totals above are historical snapshots and should be regenerated from `catalog.json` when the catalog summary is next refreshed.
