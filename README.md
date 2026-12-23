@@ -3,7 +3,7 @@
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
 > Last reviewed: 2026-12-23
-> Catalog entries: **513**
+> Catalog entries: **516**
 
 
 ## December 2026 verified additions
@@ -115,7 +115,7 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 | Category | Entries |
 |---|---:|
 | `coding-agent` | 91 |
-| `agent-infrastructure` | 67 |
+| `agent-infrastructure` | 70 |
 | `agent-harness` | 66 |
 | `mcp-tooling` | 54 |
 | `agent-orchestrator` | 45 |
@@ -640,3 +640,16 @@ This pass adds **5 more de-duplicated projects** beyond the supplemental discove
 | Orxhestra CLI | `agent-framework` | `pip install "orxhestra[cli,openai]"` | `orx` | https://github.com/NicolaiLassen/orxhestra |
 
 DIAL coordinates existing authenticated coding-agent CLIs or an OpenAI-compatible backend. Be4fter is a model-call-free local utility for requirements, task handoffs, evidence freshness, and Git-backed recovery. Comanda supports local and hosted model workflows plus MCP integration. Tutti requires Rust, tmux, and an installed coding CLI for agent sessions. Orxhestra includes a terminal agent and can expose an A2A server; its Python package also supports MCP.
+
+
+## Additional local agent-verification CLIs — December 23, 2026
+
+This follow-up adds **3 local verification tools** aimed at making coding-agent changes easier to inspect before acceptance or push. Install commands and executable names were checked against upstream project manifests and documentation.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| AgentForge QA | `agent-infrastructure` | `npx -y agentforge-qa` | `agentforge-qa` | https://github.com/Jeevang1-epic/agentforge-qa |
+| AgentCheck | `agent-infrastructure` | `npm install -g @agentcheck/cli` | `agentcheck` | https://github.com/emreordu/agentcheck |
+| BeforeDone | `agent-infrastructure` | `go install github.com/rrrrrredy/beforedone/cmd/beforedone@latest` | `beforedone` | https://github.com/rrrrrredy/beforedone |
+
+All three perform local, deterministic verification rather than model inference. Their MCP/ACP flags remain `null` because those protocol capabilities were not established by the reviewed upstream documentation.
