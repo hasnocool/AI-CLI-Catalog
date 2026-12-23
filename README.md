@@ -2,9 +2,26 @@
 
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
-> Last reviewed: 2026-09-20
-> Catalog entries: **491**
+> Last reviewed: 2026-12-23
+> Catalog entries: **503**
 
+
+## December 2026 verified additions
+
+This targeted refresh adds **8 new upstream projects** and updates the existing Agentty record to its current name, **xibe**. Installation commands and CLI binary names below were checked against upstream project documentation on 2026-12-23. Older entries were not comprehensively re-verified in this pass; use each entry's `last_verified` field to judge freshness.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| Sakana Code | `provider-agent` | `curl -fsSL https://dl.code.sakana.ai/cli/install.sh \| sh` | `sakana` | https://github.com/SakanaAI/SakanaCode |
+| Lumo Code | `provider-agent` | `curl -fsSL https://lumo.protondownload.com/code/latest/install.sh \| sh` | `lumo` | https://github.com/ProtonLumo/lumo-code |
+| Mercury CLI | `agent-harness` | `curl -fsSL https://mercury-cli.ai/install \| sh` | `mercury` | https://github.com/Whq02/MercuryCLI |
+| Haarness | `agent-harness` | `curl -fsSL https://haarness.ai/install.sh \| sh -s -- --no-desktop` | `haarness` | https://github.com/haarness/haarness |
+| MCO | `agent-orchestrator` | `npx @tt-a1i/mco@latest install` | `mco` | https://github.com/mco-org/mco |
+| PolyAct CLI | `agent-orchestrator` | `curl -fsSL https://raw.githubusercontent.com/ringlochid/polyact-cli/main/install.sh \| sh` | `pa` | https://github.com/ringlochid/polyact-cli |
+| Agent Code | `coding-agent` | `curl -fsSL https://raw.githubusercontent.com/avala-ai/agent-code/main/install.sh \| bash` | `agent` | https://github.com/avala-ai/agent-code |
+| Goa | `coding-agent` | `go install github.com/pijalu/goa/cmd/goa@latest` | `goa` | https://github.com/pijalu/goa |
+
+The former `agentty` project has moved to the xibe name and upstream repository. Its catalog slug remains `agentty` to avoid breaking existing catalog consumers; its displayed name, installer, binary and source URL now point to xibe.
 
 ## September 2026 deep research expansion
 
@@ -19,16 +36,16 @@ This review adds **60 newly cataloged CLI/agent projects** missing from the Augu
 | Reasonix | `coding-agent` | `npm install -g reasonix` | `reasonix` | https://github.com/esengine/DeepSeek-Reasonix |
 | Prime Agent | `agent-harness` | `uv tool install prime` | `prime` | https://github.com/PrimeIntellect-ai/prime-agent |
 | Trae Agent | `coding-agent` | `git clone https://github.com/bytedance/trae-agent.git && cd trae-agent && uv sync --all-extras` | `trae-agent` | https://github.com/bytedance/trae-agent |
-| Kimi Code | `coding-agent` | `curl -fsSL https://code.kimi.com/kimi-code/install.sh \| bash` | `kimi` | kimi |
+| Kimi Code | `coding-agent` | `curl -fsSL https://code.kimi.com/kimi-code/install.sh \| bash` | `kimi` | https://www.kimi.com/code/docs/en/kimi-code-cli/guides/getting-started |
 | Grok CLI | `coding-agent` | `git clone https://github.com/superagent-ai/grok-cli.git && cd grok-cli && npm install && npm link` | `grok` | https://github.com/superagent-ai/grok-cli |
 | Devon | `coding-agent` | `pipx install devon_agent && npm install -g devon-tui` | `devon-tui` | https://github.com/entropy-research/Devon |
 | AutoCodeRover | `coding-agent` | `git clone https://github.com/AutoCodeRoverSG/auto-code-rover.git` | `auto-code-rover` | https://github.com/AutoCodeRoverSG/auto-code-rover |
-| Atomic Agent | `coding-agent` | `curl -fsSL https://atomicagent.io/install \| sh` | `atomic-agent` | atomic-agent |
+| Atomic Agent | `coding-agent` | `curl -fsSL https://atomicagent.io/install \| sh` | `atomic-agent` | https://github.com/AtomicBot-ai/atomic-agent |
 | Codel | `coding-agent` | `git clone https://github.com/semanser/codel.git && cd codel && pip install -e .` | `codel` | https://github.com/semanser/codel |
 | BitFun | `coding-agent` | `git clone https://github.com/GCWing/BitFun.git` | `bitfun` | https://github.com/GCWing/BitFun |
 | Agentless | `agent-harness` | `git clone https://github.com/OpenAutoCoder/Agentless.git && cd Agentless && pip install -r requirements.txt` | `agentless` | https://github.com/OpenAutoCoder/Agentless |
 | Ouroboros | `agent-orchestrator` | `git clone https://github.com/razzant/ouroboros.git && cd ouroboros && pip install -e .` | `ouroboros` | https://github.com/razzant/ouroboros |
-| Maki | `coding-agent` | `curl -fsSL https://maki.sh/install.sh \| sh` | `maki` | maki |
+| Maki | `coding-agent` | `curl -fsSL https://maki.sh/install.sh \| sh` | `maki` | https://github.com/tontinton/maki |
 | hax | `coding-agent` | `cargo install --git https://github.com/OleksandrChekhovskyi/hax.git hax` | `hax` | https://github.com/OleksandrChekhovskyi/hax |
 | Groq Code CLI | `coding-agent` | `npm install -g groq-code-cli@latest` | `groq` | https://github.com/build-with-groq/groq-code-cli |
 | Tura | `coding-agent` | `npm install -g tura-ai` | `tura` | https://github.com/Tura-AI/tura |
@@ -66,7 +83,7 @@ This review adds **60 newly cataloged CLI/agent projects** missing from the Augu
 | Droid | `provider-agent` | `npm install -g droid` | `droid` | https://docs.factory.ai/droid-cli/cli-reference |
 | TheGitAI | `coding-agent` | `git clone https://github.com/thegitai/thegitai-cli.git` | `thegitai` | https://github.com/thegitai/thegitai-cli |
 | FetchCoder | `coding-agent` | `git clone https://github.com/fetchai/fetchcoder-releases.git` | `fetchcoder` | https://github.com/fetchai/fetchcoder-releases |
-| Cursor CLI | `provider-agent` | `curl https://cursor.com/install -fsS \| bash` | `agent` | agent |
+| Cursor CLI | `provider-agent` | `curl https://cursor.com/install -fsS \| bash` | `agent` | https://cursor.com/cli |
 | Tabnine CLI | `provider-agent` | `git clone https://github.com/codota/tabnine-cli.git` | `tabnine` | https://docs.tabnine.com/main/getting-started/tabnine-cli |
 | AionUi | `agent-ui` | `git clone https://github.com/iOfficeAI/AionUi.git` | `aionui` | https://github.com/iOfficeAI/AionUi |
 | vibe-kanban | `agent-orchestrator` | `npx vibe-kanban` | `vibe-kanban` | https://github.com/BloopAI/vibe-kanban |
@@ -83,12 +100,12 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 
 | Category | Entries |
 |---|---:|
-| `coding-agent` | 85 |
+| `coding-agent` | 90 |
 | `agent-infrastructure` | 66 |
-| `agent-harness` | 61 |
+| `agent-harness` | 64 |
 | `mcp-tooling` | 54 |
-| `agent-orchestrator` | 40 |
-| `provider-agent` | 32 |
+| `agent-orchestrator` | 42 |
+| `provider-agent` | 34 |
 | `inference` | 23 |
 | `agent-framework` | 22 |
 | `provider-infrastructure` | 19 |
