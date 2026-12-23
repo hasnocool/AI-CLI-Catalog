@@ -3,8 +3,22 @@
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
 > Last reviewed: 2026-12-23
-> Catalog entries: **516**
+> Catalog entries: **520**
 
+
+
+## Additional verified terminal agents — December 23, 2026
+
+This pass adds **4 new projects** after checking their upstream installation instructions, executable names, and repository licensing. Unverified capability flags remain `null` in the machine-readable catalog.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| nca | `coding-agent` | `curl -fsSL https://nca-cli.com/install \| bash` | `nca` | https://github.com/madebyaris/native-cli-ai |
+| Zode | `coding-agent` | `curl -fsSL https://raw.githubusercontent.com/ZSeven-W/zode/main/scripts/install.sh \| sh` | `zode` | https://github.com/ZSeven-W/zode |
+| Calliope CLI | `coding-agent` | `npm install -g @calliopelabs/cli` | `calliope` | https://github.com/calliopeai/calliope-cli |
+| Albatross | `agent-harness` | `cargo install albatross-cli` | `albatross` | https://github.com/morganlinton/Albatross |
+
+**Notes:** nca is a Rust-native agent with MCP, ACP, multi-provider support, background sessions and isolated worktrees. Zode is a Rust TUI with local Ollama/OpenAI-compatible providers, MCP, ACP, subagents and an OS sandbox enabled by default. Calliope supports local/self-hosted model backends, ACP, audit logs and budget-bounded orchestration. Albatross supports local model runtimes, transparent model routing, MCP and subscription-backed login for supported providers.
 
 ## December 2026 verified additions
 
