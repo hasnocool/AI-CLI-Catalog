@@ -2,8 +2,8 @@
 
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
-> Last reviewed: 2026-09-20
-> Catalog entries: **491**
+> Last reviewed: 2026-12-23
+> Catalog entries: **497**
 
 
 ## September 2026 deep research expansion
@@ -579,5 +579,20 @@ This pass adds **4 newly verified terminal-first AI tools** discovered from curr
 | Xyne CLI | `coding-agent` | `npm install -g @xyne/xyne-cli` | `xyne` | https://github.com/xyne/xyne-cli |
 | Agent Commander | `agent-orchestrator` | `npm install -g agent-commander` | `start-agent` | https://github.com/link-assistant/agent-commander |
 | Cairn | `observability` | `uv tool install cairn-workspace` | `cairn` | https://github.com/Harsh-Daga/Cairn |
+
+The machine-readable `catalog.json` remains the canonical source of truth.
+
+## December 23, 2026 verified expansion
+
+This pass adds **6 new terminal-first coding agents** discovered through current upstream documentation and repositories. Capability flags remain conservative: unsupported or unverified features are recorded as `null`, not inferred.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| Agent Code | `coding-agent` | `curl -fsSL https://raw.githubusercontent.com/avala-ai/agent-code/main/install.sh \| bash` | `agent` | https://github.com/avala-ai/agent-code |
+| CodingBuddy | `coding-agent` | `curl -fsSL https://raw.githubusercontent.com/aloundoye/codingbuddy/main/scripts/install.sh \| bash` | `codingbuddy` | https://github.com/aloundoye/codingbuddy |
+| Lumo Code | `coding-agent` | `curl -fsSL https://lumo.protondownload.com/code/latest/install.sh \| sh` | `lumo` | https://github.com/ProtonLumo/lumo-code |
+| Mercury CLI | `coding-agent` | `curl -fsSL https://mercury-cli.ai/install \| sh` | `mercury` | https://mercury-cli.ai/ |
+| Rune Code | `coding-agent` | `git clone https://github.com/niklasmarderx/rune.git && cd rune/rust && cargo install --path crates/rusty-claude-cli` | `rune` | https://github.com/niklasmarderx/rune |
+| Sakana Code | `coding-agent` | `curl -fsSL https://dl.code.sakana.ai/cli/install.sh \| sh` | `sakana` | https://github.com/SakanaAI/SakanaCode |
 
 The machine-readable `catalog.json` remains the canonical source of truth.
