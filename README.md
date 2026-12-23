@@ -3,7 +3,7 @@
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
 > Last reviewed: 2026-12-23
-> Catalog entries: **508**
+> Catalog entries: **513**
 
 
 ## December 2026 verified additions
@@ -115,13 +115,13 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 | Category | Entries |
 |---|---:|
 | `coding-agent` | 91 |
-| `agent-infrastructure` | 66 |
-| `agent-harness` | 65 |
+| `agent-infrastructure` | 67 |
+| `agent-harness` | 66 |
 | `mcp-tooling` | 54 |
-| `agent-orchestrator` | 43 |
+| `agent-orchestrator` | 45 |
 | `provider-agent` | 34 |
 | `inference` | 23 |
-| `agent-framework` | 22 |
+| `agent-framework` | 23 |
 | `provider-infrastructure` | 19 |
 | `observability` | 18 |
 | `gateway` | 15 |
@@ -625,3 +625,18 @@ This review adds **4 de-duplicated projects** to the machine-readable catalog. I
 | NBX Code | `coding-agent` | `pip install nbx-code` | `nibux` | https://pypi.org/project/nbx-code/ |
 
 The category totals in this README were regenerated from `catalog.json` for the December 23, 2026 snapshot. The machine-readable `catalog.json` remains the canonical source of truth.
+
+
+## Further verified CLI projects — December 23, 2026
+
+This pass adds **5 more de-duplicated projects** beyond the supplemental discoveries above. Install commands and CLI identities were checked against upstream project files and documentation.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| DIAL | `agent-harness` | `npm install -g getdial` | `dial` | https://github.com/victorysightsound/dial |
+| Be4fter | `agent-infrastructure` | `npm install -g be4fter` | `be4fter` | https://github.com/timeqx/Be4fter |
+| Comanda | `agent-orchestrator` | `go install github.com/kris-hansen/comanda@latest` | `comanda` | https://github.com/kris-hansen/comanda |
+| Tutti | `agent-orchestrator` | `cargo install tutti` | `tt` | https://github.com/nutthouse/tutti |
+| Orxhestra CLI | `agent-framework` | `pip install "orxhestra[cli,openai]"` | `orx` | https://github.com/NicolaiLassen/orxhestra |
+
+DIAL coordinates existing authenticated coding-agent CLIs or an OpenAI-compatible backend. Be4fter is a model-call-free local utility for requirements, task handoffs, evidence freshness, and Git-backed recovery. Comanda supports local and hosted model workflows plus MCP integration. Tutti requires Rust, tmux, and an installed coding CLI for agent sessions. Orxhestra includes a terminal agent and can expose an A2A server; its Python package also supports MCP.
