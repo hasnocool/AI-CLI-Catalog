@@ -3,7 +3,7 @@
 A machine-readable catalog of terminal-first **AI coding agents**, **agent harnesses**, **agent orchestrators**, **agent frameworks**, **local inference runtimes**, **gateways**, and supporting CLI infrastructure.
 
 > Last reviewed: 2026-12-23
-> Catalog entries: **516**
+> Catalog entries: **521**
 
 
 ## December 2026 verified additions
@@ -114,11 +114,11 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 
 | Category | Entries |
 |---|---:|
-| `coding-agent` | 91 |
+| `coding-agent` | 93 |
 | `agent-infrastructure` | 70 |
-| `agent-harness` | 66 |
+| `agent-harness` | 67 |
 | `mcp-tooling` | 54 |
-| `agent-orchestrator` | 45 |
+| `agent-orchestrator` | 46 |
 | `provider-agent` | 34 |
 | `inference` | 23 |
 | `agent-framework` | 23 |
@@ -128,7 +128,7 @@ Key fields: `category`, `installer`, `installer_type`, `binary`, `open_source`, 
 | `eval-harness` | 13 |
 | `agent-ui` | 12 |
 | `security-eval` | 9 |
-| `general-ai-cli` | 8 |
+| `general-ai-cli` | 9 |
 | `model-tooling` | 6 |
 | `provider-cli` | 6 |
 | `acp-bridge` | 2 |
@@ -653,3 +653,18 @@ This follow-up adds **3 local verification tools** aimed at making coding-agent 
 | BeforeDone | `agent-infrastructure` | `go install github.com/rrrrrredy/beforedone/cmd/beforedone@latest` | `beforedone` | https://github.com/rrrrrredy/beforedone |
 
 All three perform local, deterministic verification rather than model inference. Their MCP/ACP flags remain `null` because those protocol capabilities were not established by the reviewed upstream documentation.
+
+
+## Additional terminal AI tools — December 23, 2026
+
+This pass adds **5 de-duplicated projects** discovered after the 516-entry review. CLI names and installation paths were checked against upstream documentation, package metadata, and repository manifests.
+
+| Tool | Category | One-line install | Binary | Source |
+|---|---|---|---|---|
+| Pax | `coding-agent` | `uv tool install pydantic-ai-pax` | `pax` | https://pydantic.dev/docs/ai/pax/ |
+| Opsh | `general-ai-cli` | `curl -fsSL https://opsh.dev/install.sh \| sh` | `opsh` | https://github.com/opsh-dev/opsh |
+| Freepi | `coding-agent` | `npm install -g free-pi-cli` | `free-pi-cli` | https://github.com/dennisonbertram/free-pi-cli |
+| Toris Agent | `agent-harness` | `brew tap torisKR/tools https://github.com/torisKR/toris-agent.git && brew install torisKR/tools/toris-agent` | `toris` | https://github.com/torisKR/toris-agent |
+| Synapse | `agent-orchestrator` | `git clone https://github.com/maulanasdqn/synapse.git && cd synapse && cargo install --path synapse-cli` | `synapse` | https://github.com/maulanasdqn/synapse |
+
+**Usage and licensing notes:** Opsh executes real local and remote commands with the operator's privileges; review its approval policy and security documentation before use. Freepi's free tier may use session data to improve or train models; do not use that tier with secrets or code you are not permitted to share. Synapse has no upstream `LICENSE` file in the reviewed repository, so its `open_source` flag is `false` despite the source being publicly viewable. Pax's former `clai2` name is deprecated; the current package and command are `pydantic-ai-pax` and `pax`.
